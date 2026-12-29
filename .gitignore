@@ -16,3 +16,7 @@ venv/
 
 # Env
 .env
+
+# Model checkpoints and OS files
+checkpoints/
+.DS_Store

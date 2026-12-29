@@ -1,6 +1,6 @@
 # ECG Classification on PTB-XL
 
-This repo trains a 1D ResNet to classify 12-lead ECGs from PTB-XL into five diagnostic superclasses, built to develop biosignal processing skills for a specific job application.
+This repository trains a 1D ResNet from scratch to classify 12-lead ECGs from PTB-XL (v1.0.3, 21,799 records) into five diagnostic superclasses using the official stratified fold split.
 
 ## What
 
